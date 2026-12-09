@@ -1,6 +1,6 @@
 # Dubai real estate market | Q1–Q3 2026
 
-How do Dubai neighbourhoods compare on property prices, rental income and sales activity? This project uses Dubai Land Department records, PostgreSQL and Power BI to compare areas from January through September 2026. Select an area in the report to see its price and rent per square metre, monthly sales, contract renewals and scheduled housing supply.
+How do Dubai neighbourhoods compare on property prices, rental income and sales activity? This project uses open data dowloaded from [Dubai Land Department](https://dubailand.gov.ae/en/open-data/real-estate-data/#/), PostgreSQL and Power BI to compare areas from January through September 2026. Select an area in the report to see its price and rent per square metre, monthly sales, contract renewals and scheduled housing supply.
 
 ![Business Bay dashboard showing monthly sales, estimated rental yield, renewal share and scheduled units](dashboard-business-bay.png)
 
